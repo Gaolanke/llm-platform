@@ -116,6 +116,27 @@ class Rules(unittest.TestCase):
         finally:
             engine.command_of = old
 
+    def test_readme_matches_code(self):
+        """说明里写的例子、权重、门槛和题数，要和代码一致。"""
+        ability, score = results.combine(dict(bench=80, bleu=50, ppl=1.6), 60, 1.0, S, {"ppl", "bleu", "energy"})
+        self.assertEqual((round(ability, 1), round(score, 1)), (70.5, 69.0))
+        w, q = S["weights"], S["quality_weights"]
+        share = [w["quality"] * q[k] / 100 for k in ("bench", "bleu", "ppl")] + [w["speed"], w["energy"]]
+        text = (ROOT / "README.md").read_text("utf-8")
+        for x in share:
+            self.assertIn("**%d%%**" % x, text)
+        self.assertEqual((sum(share), S["min_tps"], S["max_ttft_ms"]), (100, 15, 3000))
+        items = questions.builtin()["items"]
+        for n, each in ((35, 5), (105, 15), (280, 40)):
+            count = {}
+            for x in items[:n]:
+                count[x["category"]] = count.get(x["category"], 0) + 1
+            self.assertEqual(set(count.values()), {each})
+            self.assertEqual(len(count), 7)
+        for name in count:
+            total = sum(x["category"] == name for x in items)
+            self.assertIn("| %s | %d |" % (name, total), text)
+
     def test_too_big_model(self):
         hw = dict(chosen=[0], vram_gib=24.0)
         m = catalog.validate(dict(id="a/b", weights_gb=32, params_b=32))

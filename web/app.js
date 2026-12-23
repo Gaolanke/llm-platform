@@ -369,7 +369,7 @@ VIEW.records = async () => {
     h("div.card.stack", h("h2", "任务"), table(["任务", "状态", "结果", "谁发起", "时间"], jobs.jobs.map(j => [link(j.title, () => showJob(j.id)), tag(...J[j.status]), j.message, j.who, j.created])))];
 };
 const showRun = attempt(async id => {
-  const d = await call("/api/run?id=" + id), ST = { ok: "答对", wrong: "答错", format_error: "格式不对", truncated: "没写完", runtime_error: "请求出错", refused: "拒答" };
+  const d = await call("/api/run?id=" + id), ST = { ok: "答对", wrong: "答错", format_error: "格式不对", truncated: "没写完", runtime_error: "请求出错", refusal: "拒答" };
   dialog(d.run.model, [h("p", d.run.hw_class + "，" + d.run.started + (d.run.note ? "，" + d.run.note : "")), d.metrics.length ? table(["指标", "数值", "数量", "说明"], d.metrics.map(m => [m.name, fmt(m.value, 2), m.n, m.detail])) : null,
     d.perf.length ? table(["同时人数", "轮", "总速度", "每人速度", "首字最慢 5%", "失败"], d.perf.map(p => [p.level + " 人", p.round, fmt(p.tps), fmt(p.stream_tps), fmt(p.ttft_p95, 0), p.failed])) : null,
     d.items.length ? h("details", h("summary", "每道题（没答对的排前面，最多 500 道）"), table(["类别", "结果", "用时", "回答"], d.items.map(i => [i.category, ST[i.status] || i.status, fmt(i.e2e_s) + " 秒", h("pre", i.answer || "")]))) : null], null, true);
