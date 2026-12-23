@@ -1,0 +1,193 @@
+[
+ {
+  "id": "Qwen/Qwen3-32B-FP8",
+  "family": "Qwen3",
+  "params_b": 32.0,
+  "active_b": 32.0,
+  "weights_gb": 32.0,
+  "quant": "FP8",
+  "reasoning_parser": "qwen3",
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "Qwen/Qwen3-32B",
+  "family": "Qwen3",
+  "params_b": 32.0,
+  "active_b": 32.0,
+  "weights_gb": 61.0,
+  "quant": "BF16",
+  "reasoning_parser": "qwen3",
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "Qwen/Qwen3-32B-AWQ",
+  "family": "Qwen3",
+  "params_b": 32.0,
+  "active_b": 32.0,
+  "weights_gb": 18.0,
+  "quant": "AWQ-INT4",
+  "reasoning_parser": "qwen3",
+  "extra_args": [
+   "--quantization",
+   "awq_marlin"
+  ],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "Qwen/Qwen3-30B-A3B-FP8",
+  "family": "Qwen3",
+  "params_b": 30.5,
+  "active_b": 3.3,
+  "weights_gb": 30.2,
+  "quant": "FP8",
+  "reasoning_parser": "qwen3",
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8",
+  "family": "Qwen3",
+  "params_b": 30.5,
+  "active_b": 3.3,
+  "weights_gb": 29.0,
+  "quant": "FP8",
+  "reasoning_parser": null,
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+  "family": "DeepSeek-R1",
+  "params_b": 32.0,
+  "active_b": 32.0,
+  "weights_gb": 61.0,
+  "quant": "BF16",
+  "reasoning_parser": "deepseek_r1",
+  "extra_args": [],
+  "license": "mit",
+  "note": ""
+ },
+ {
+  "id": "RedHatAI/Llama-3.3-70B-Instruct-FP8-dynamic",
+  "family": "Llama-3.3",
+  "params_b": 70.0,
+  "active_b": 70.0,
+  "weights_gb": 67.6,
+  "quant": "FP8",
+  "reasoning_parser": null,
+  "extra_args": [],
+  "license": "llama3.3",
+  "note": ""
+ },
+ {
+  "id": "Shanghai_AI_Laboratory/internlm3-8b-instruct",
+  "family": "InternLM3",
+  "params_b": 8.0,
+  "active_b": 8.0,
+  "weights_gb": 16.4,
+  "quant": "BF16",
+  "reasoning_parser": null,
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "Qwen/Qwen4-35B-A3B-FP8",
+  "family": "Qwen4",
+  "params_b": 35,
+  "active_b": 3,
+  "weights_gb": 56.0,
+  "quant": "FP8",
+  "reasoning_parser": "qwen4",
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ },
+ {
+  "id": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+  "family": "Qwen2.5",
+  "params_b": 72.0,
+  "active_b": 72.0,
+  "weights_gb": 38.7,
+  "quant": "AWQ-INT4",
+  "reasoning_parser": null,
+  "extra_args": [
+   "--quantization",
+   "awq_marlin"
+  ],
+  "license": "other",
+  "note": ""
+ },
+ {
+  "id": "ZhipuAI/GLM-4-32B-0414",
+  "family": "GLM-4",
+  "params_b": 32.0,
+  "active_b": 32.0,
+  "weights_gb": 60.7,
+  "quant": "BF16",
+  "reasoning_parser": null,
+  "extra_args": [],
+  "license": "mit",
+  "note": ""
+ },
+ {
+  "id": "ZhipuAI/GLM-Z1-32B-0414",
+  "family": "GLM-Z1",
+  "params_b": 32.0,
+  "active_b": 32.0,
+  "weights_gb": 60.7,
+  "quant": "BF16",
+  "reasoning_parser": "deepseek_r1",
+  "extra_args": [],
+  "license": "mit",
+  "note": ""
+ },
+ {
+  "id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+  "family": "DeepSeek-R1",
+  "params_b": 8.0,
+  "active_b": 8.0,
+  "weights_gb": 15.3,
+  "quant": "BF16",
+  "reasoning_parser": "deepseek_r1",
+  "extra_args": [],
+  "license": "mit",
+  "note": ""
+ },
+ {
+  "id": "LLM-Research/gemma-3-27b-it",
+  "family": "Gemma-3",
+  "params_b": 27.0,
+  "active_b": 27.0,
+  "weights_gb": 51.1,
+  "quant": "BF16",
+  "reasoning_parser": null,
+  "extra_args": [
+   "--enforce-eager",
+   "--attention-backend",
+   "TRITON_ATTN",
+   "--language-model-only"
+  ],
+  "license": "gemma",
+  "note": ""
+ },
+ {
+  "id": "RedHatAI/Mistral-Small-24B-Instruct-2501-FP8-dynamic",
+  "family": "Mistral",
+  "params_b": 24.0,
+  "active_b": 24.0,
+  "weights_gb": 23.2,
+  "quant": "FP8",
+  "reasoning_parser": null,
+  "extra_args": [],
+  "license": "apache-2.0",
+  "note": ""
+ }
+]

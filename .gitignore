@@ -1,0 +1,7 @@
+var/
+var-demo/
+local/
+dist/
+__pycache__/
+.claude/
+.DS_Store

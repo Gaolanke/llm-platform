@@ -1,0 +1,78 @@
+{
+ "bleu": [
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe library closes at nine tonight.",
+   "reference": "图书馆今晚九点关门。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nPlease turn off the lights before you leave.",
+   "reference": "离开前请关灯。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nShe has been studying Chinese for three years.",
+   "reference": "她学中文已经三年了。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe meeting was put off until next Monday.",
+   "reference": "会议推迟到了下周一。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThis bridge was built more than a hundred years ago.",
+   "reference": "这座桥建于一百多年前。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe new battery lasts twice as long as the old one.",
+   "reference": "新电池的续航时间是旧电池的两倍。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nIf it rains tomorrow, the game will be cancelled.",
+   "reference": "如果明天下雨，比赛就会取消。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nHe forgot to save the file and lost two hours of work.",
+   "reference": "他忘了保存文件，白干了两个小时。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe temperature dropped sharply during the night.",
+   "reference": "夜里气温急剧下降。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nStudents can borrow up to ten books at a time.",
+   "reference": "学生一次最多可以借十本书。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe server was shut down for maintenance.",
+   "reference": "服务器因维护而关闭。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nWe need more data before we can draw a conclusion.",
+   "reference": "我们需要更多数据才能得出结论。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe train to Lanzhou leaves from platform six.",
+   "reference": "开往兰州的火车从六号站台发车。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nRegular exercise helps reduce stress.",
+   "reference": "经常锻炼有助于减轻压力。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nThe experiment failed because the wire was loose.",
+   "reference": "实验失败是因为电线松了。"
+  },
+  {
+   "prompt": "把下面的英文译成中文，只输出译文，不要解释。\n\nPrices have risen by five percent since last year.",
+   "reference": "价格比去年上涨了百分之五。"
+  }
+ ],
+ "ppl": [
+  "实验楼的电梯这周在检修，三楼以上的同学请走东侧楼梯。钥匙由值班老师统一保管，用完当天归还。",
+  "周六下午雨停了，操场边的积水映着路灯，几个孩子蹲在旁边，用树枝拨着落叶当小船。",
+  "测量电流时，要先估计大小再选量程。如果不知道大概数值，就从最大的一挡开始，逐级往下调。",
+  "老人把旧收音机拆开，擦掉触点上的锈，又重新焊好一根断线。旋钮转到一半，里面传出了沙沙的声音。",
+  "合同约定货物应在每月十五日前送达。如遇节假日顺延，但卖方需要提前两天书面通知买方。",
+  "The pump stopped twice during the night, so the technician replaced the relay and checked the wiring again in the morning.",
+  "数据传到服务器之前会先压缩，这样能省下大约一半的带宽，代价是处理器要多花一点时间。",
+  "从村口到学校有四里山路，冬天天亮得晚，她总是提着一盏灯走在最前面。"
+ ]
+}

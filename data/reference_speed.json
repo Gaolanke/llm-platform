@@ -1,0 +1,65 @@
+{
+ "name": "双 L20 七模型实测",
+ "hw_class": "2× L20",
+ "bandwidth": 1728,
+ "vllm": "0.35.0rc1",
+ "note": "单并发速度、首字时间，以及 4 并发总吞吐和满载功耗。没有可比的答题成绩。",
+ "records": [
+  {
+   "model": "Qwen/Qwen4-35B-A3B-FP8",
+   "tps": 142.87,
+   "ttft_ms": 64.5,
+   "agg_tps_4": 422.42,
+   "watts": 218.3,
+   "temp_c": 64
+  },
+  {
+   "model": "Qwen/Qwen3-Coder-30B-A3B-Instruct-FP8",
+   "tps": 187.26,
+   "ttft_ms": 44.9,
+   "agg_tps_4": 495.37,
+   "watts": 199.7,
+   "temp_c": 60
+  },
+  {
+   "model": "Qwen/Qwen3-32B-FP8",
+   "tps": 39.3,
+   "ttft_ms": 79.0,
+   "agg_tps_4": 152.45,
+   "watts": 255.5,
+   "temp_c": 67
+  },
+  {
+   "model": "Qwen/Qwen2.5-72B-Instruct-AWQ",
+   "tps": 33.21,
+   "ttft_ms": 125.8,
+   "agg_tps_4": 127.23,
+   "watts": 281.6,
+   "temp_c": 69
+  },
+  {
+   "model": "ZhipuAI/GLM-4-32B-0414",
+   "tps": 22.02,
+   "ttft_ms": 92.0,
+   "agg_tps_4": 69.77,
+   "watts": 277.6,
+   "temp_c": 69
+  },
+  {
+   "model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+   "tps": 22.05,
+   "ttft_ms": 91.8,
+   "agg_tps_4": 83.73,
+   "watts": 281.8,
+   "temp_c": 70
+  },
+  {
+   "model": "LLM-Research/gemma-3-27b-it",
+   "tps": 12.46,
+   "ttft_ms": 125.0,
+   "agg_tps_4": 49.0,
+   "watts": 188.2,
+   "temp_c": 64
+  }
+ ]
+}

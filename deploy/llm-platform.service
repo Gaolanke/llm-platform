@@ -1,0 +1,17 @@
+# 开机自动启动平台。用普通账号运行，不需要 root。
+# 装法见 README 的“开机自动启动”。
+[Unit]
+Description=LLM platform
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/llm-platform
+ExecStart=/usr/bin/env python3 app.py serve
+Restart=on-failure
+RestartSec=10
+# 只停平台自己。已部署的模型继续服务，平台重启后会重新接管。
+KillMode=process
+TimeoutStopSec=90
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,58 @@
+{
+ "host": "demo-server",
+ "os": "Ubuntu 22.04（演示）",
+ "cpu": "演示用处理器",
+ "threads": 128,
+ "ram_mib": 515072,
+ "ram_used_mib": 24000,
+ "software": {
+  "vllm": "模拟",
+  "modelscope": "模拟",
+  "evalscope": null,
+  "docker": null,
+  "nvcc": null
+ },
+ "gpus": [
+  {
+   "index": 0,
+   "uuid": "GPU-DEMO-0",
+   "name": "NVIDIA L20",
+   "total_mib": 46068.0,
+   "used_mib": 5.0,
+   "driver": "演示",
+   "temp_c": 44.0,
+   "power_w": 35.0,
+   "power_limit_w": 275.0,
+   "power_default_w": 275.0,
+   "util_pct": 0.0,
+   "fan_pct": null,
+   "ecc": 0.0,
+   "pcie_width": 16.0,
+   "pcie_width_max": 16.0,
+   "persistence": "Enabled"
+  },
+  {
+   "index": 1,
+   "uuid": "GPU-DEMO-1",
+   "name": "NVIDIA L20",
+   "total_mib": 46068.0,
+   "used_mib": 5.0,
+   "driver": "演示",
+   "temp_c": 45.0,
+   "power_w": 35.0,
+   "power_limit_w": 275.0,
+   "power_default_w": 275.0,
+   "util_pct": 0.0,
+   "fan_pct": null,
+   "ecc": 0.0,
+   "pcie_width": 16.0,
+   "pcie_width_max": 16.0,
+   "persistence": "Enabled"
+  }
+ ],
+ "processes": [],
+ "disk": {
+  "total_gb": 7000.0,
+  "free_gb": 2900.0
+ }
+}
